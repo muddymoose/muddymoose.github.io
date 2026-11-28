@@ -22,7 +22,7 @@ site:
   tagline: "Fresh milled · Baked with love"
   heading_primary: "Basecamp"           # Big title: first word
   heading_accent: "Bakery"              # Big title: second word (colored in accent)
-  header_note: "Orders must be submitted at least 48 hours in advance"
+  header_note: "Located in North West Rochester, MN"
   footer: "© Basecamp Bakery · Fresh milled, baked with love · Orders by request only"
   advance_hours: 48                     # Used in header note + the checkbox label
   success_heading: "Order Received!"
