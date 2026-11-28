@@ -117,9 +117,9 @@ menu:
       - label: "1 dozen"
         price: 16
   - id: scones
-    icon: "🍓"
-    name: "Strawberries & Cream Scones"
-    description: "Tender, flaky scones made with soft white wheat. Loaded with sweet strawberries and a hint of vanilla."
+    icon: "🍂"
+    name: "Pumpkin Coffee Cake Scones"
+    description: "Tender scones made with soft white wheat. Filled with cream cheese and finished off with a scrumptious crumble."
     price_display: "Three $12 · Six $22"
     sizes:
       - label: "Three"
@@ -140,7 +140,7 @@ menu:
 #   Set `enabled: false` to hide this whole section (banner + boxes +
 #   the special pickup day in the dropdown). No other changes needed.
 special_event:
-  enabled: false
+  enabled: true
   title: "Pre-Ordered Holiday Specials"
   subtitle: "Holiday Expo Exclusive"
   icon: "❄️"
@@ -157,30 +157,26 @@ special_event:
     - date: "2026-11-03"
       label: "Thursday, December 3rd"
   boxes:
-    - name: "Hot Cocoa Cookie"
+    - name: "Hot Cocoa Cookies"
       serves: "4"
       price: 8
       items:
-        - "🍪 Patriotic Sugar Cookies ×3"
-        - "🫐 Triple Berry Cobbler Scones ×2"
-        - "🍫 S'more's Cookies ×6"
-    - name: "The Centennial"
-      serves: "4–6"
-      price: 48
+        - "☕ Hot Cocoa Cookies ×3"
+        - "Decadent chocolate cookies topped with a toasted marshmellow and chocolate glaze."
+    - name: "Cookie Flight"
+      serves: "3"
+      price: 6
       featured: true                    # Adds "Most Popular" tag
       items:
-        - "🍪 Patriotic Sugar Cookies ×4"
-        - "🫐 Triple Berry Cobbler Scones ×3"
-        - "🍫 S'more's Cookies ×6"
-        - "🌀 Raspberry Sweet Rolls ×3"
-    - name: "The Grand Finale"
-      serves: "8–10"
-      price: 72
+        - "🍫 Chocolate Chip Cookie ×1"
+        - "🍪 Cinnadoodle Cookie ×1"
+        - "☕ Hot Cocoa Cookie ×1"
+    - name: "Garlic Parmesan Knots"
+      serves: "4-6"
+      price: 10
       items:
-        - "🍪 Patriotic Sugar Cookies ×6"
-        - "🫐 Triple Berry Cobbler Scones ×4"
-        - "🍫 S'more's Cookies ×12"
-        - "🌀 Raspberry Sweet Rolls ×5"
+        - "🧄 Garlic Parmesan Knots ×6"
+        - "Soft, buttery rolls topped with garlic, parsley, and melted parmesan."
 
 # ── Payment ────────────────────────────────────────────────────────────
 payment:
