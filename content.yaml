@@ -97,7 +97,7 @@ menu:
       - label: "1 dozen"
         price: 22
   - id: cookies_smores
-    icon: "🍪"
+    icon: "🍫"
     name: "S'more Cookies"
     description: "A whole grain 2oz delight filled with biscoff cookies, marshmallows, and chocolate chips."
     price_display: "Half dozen $10 · Dozen $18"
@@ -120,22 +120,22 @@ menu:
     icon: "🍂"
     name: "Pumpkin Coffee Cake Scones"
     description: "Tender scones made with soft white wheat. Filled with cream cheese and finished off with a scrumptious crumble."
-    price_display: "Three $12 · Six $22"
+    price_display: "Two $10 · Four $18"
     sizes:
-      - label: "Three"
-        price: 12
-      - label: "Six"
-        price: 22
+      - label: "Two"
+        price: 9
+      - label: "Four"
+        price: 18
   - id: scones_tripleberry
     icon: "🫐"
     name: "Triple Berry Cobbler Scones"
     description: "Rustic, golden-topped scones packed with three kinds of berries made with soft white wheat"
-    price_display: "Three $12 · Six $22"
+    price_display: "Two $10 · Four $18"
     sizes:
-      - label: "Three"
-        price: 12
-      - label: "Six"
-        price: 22
+      - label: "Two"
+        price: 9
+      - label: "Four"
+        price: 18
 # ── Seasonal/holiday special ───────────────────────────────────────────
 #   Set `enabled: false` to hide this whole section (banner + boxes +
 #   the special pickup day in the dropdown). No other changes needed.
@@ -157,12 +157,12 @@ special_event:
     - date: "2026-11-03"
       label: "Thursday, December 3rd"
   boxes:
-    - name: "Hot Cocoa Cookies"
-      serves: "4"
+    - name: "Cranberry Orange Rolls"
+      serves: "2"
       price: 8
       items:
-        - "☕ Hot Cocoa Cookies ×4"
-        - "Decadent chocolate cookies topped with a toasted marshmellow and chocolate glaze."
+        - "🍊 Cranberry Orange Rolls ×2"
+        - "Sweet rolls filled with tart cranberries, topped with a bright orange glaze."
     - name: "Cookie Flight"
       serves: "3"
       price: 6
