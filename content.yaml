@@ -22,7 +22,7 @@ site:
   tagline: "Fresh milled · Baked with love"
   heading_primary: "Basecamp"           # Big title: first word
   heading_accent: "Bakery"              # Big title: second word (colored in accent)
-  header_note: "Located in North West Rochester, MN"
+  header_note: "Located in Northwest Rochester near John Marshall High School"
   footer: "© Basecamp Bakery · Fresh milled, baked with love · Orders by request only"
   advance_hours: 48                     # Used in header note + the checkbox label
   success_heading: "Order Received!"
