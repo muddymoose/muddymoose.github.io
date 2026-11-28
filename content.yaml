@@ -83,7 +83,7 @@ menu:
     price_display: "4 for $14 · Dozen for $38"
     sizes:
       - label: "4 rolls"
-        price: 14
+        price: 16
       - label: "1 dozen"
         price: 38
   - id: cookies
@@ -103,9 +103,9 @@ menu:
     price_display: "Half dozen $10 · Dozen $18"
     sizes:
       - label: "Half dozen"
-        price: 10
+        price: 12
       - label: "1 dozen"
-        price: 18
+        price: 22
   - id: dinner
     icon: "🫓"
     name: "Dinner Rolls"
@@ -113,7 +113,7 @@ menu:
     price_display: "Half dozen $8 · Dozen $16"
     sizes:
       - label: "Half dozen"
-        price: 8
+        price: 9
       - label: "1 dozen"
         price: 16
   - id: scones
@@ -161,7 +161,7 @@ special_event:
       serves: "4"
       price: 8
       items:
-        - "☕ Hot Cocoa Cookies ×3"
+        - "☕ Hot Cocoa Cookies ×4"
         - "Decadent chocolate cookies topped with a toasted marshmellow and chocolate glaze."
     - name: "Cookie Flight"
       serves: "3"
@@ -173,7 +173,7 @@ special_event:
         - "☕ Hot Cocoa Cookie ×1"
     - name: "Garlic Parmesan Knots"
       serves: "4-6"
-      price: 10
+      price: 9
       items:
         - "🧄 Garlic Parmesan Knots ×6"
         - "Soft, buttery rolls topped with garlic, parsley, and melted parmesan."
